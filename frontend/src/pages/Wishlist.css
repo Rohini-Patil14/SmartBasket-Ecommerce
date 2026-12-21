@@ -1,0 +1,41 @@
+
+.wishlist-page {
+    padding: 110px 40px 40px;
+}
+
+.wishlist-page h2 {
+    margin-bottom: 25px;
+}
+
+.wishlist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.wishlist-card {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.wishlist-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.wishlist-card a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.wishlist-card button {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
